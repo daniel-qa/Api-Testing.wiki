@@ -2,6 +2,34 @@
 
 ## 斷言
 
+
+###　Asserting a value type
+
+檢查　type 
+
+Test the type of any part of the response:
+```
+/* response has this structure:
+{
+  "name": "Jane",
+  "age": 29,
+  "hobbies": [
+    "skating",
+    "painting"
+  ],
+  "email": null
+}
+*/
+const jsonData = pm.response.json();
+pm.test("Test data type of the response", () => {
+  pm.expect(jsonData).to.be.an("object");
+  pm.expect(jsonData.name).to.be.a("string");
+  pm.expect(jsonData.age).to.be.a("number");
+  pm.expect(jsonData.hobbies).to.be.an("array");
+  pm.expect(jsonData.website).to.be.undefined;
+  pm.expect(jsonData.email).to.be.null;
+});
+```
 ### 斷言包含一個對象
 
 檢查對像是否是父對象的一部分：
