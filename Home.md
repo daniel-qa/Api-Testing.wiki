@@ -5,7 +5,7 @@
 ### 斷言包含一個對象
 
 檢查對像是否是父對象的一部分：
-
+```
 /*
 response has the following structure:
 {
@@ -14,7 +14,8 @@ response has the following structure:
   "errors": []
 }
 */
-
+```
+```
 pm.test("Object is contained", () => {
   const expectedObject = {
     "created": true,
@@ -22,4 +23,6 @@ pm.test("Object is contained", () => {
   };
   pm.expect(pm.response.json()).to.deep.include(expectedObject);
 });
+
+```
 Using.deep導致鏈中所有.equal, .include, .members, .keys, 和.property斷言使用深度相等（鬆散相等）而不是嚴格 ( ===) 相等。雖然.eql也比較鬆散，但.deep.equal導致深度相等比較也可用於鏈中的任何其他斷言，而.eql不會。
