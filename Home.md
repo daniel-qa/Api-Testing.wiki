@@ -2,6 +2,17 @@
 
 ## 斷言
 
+*  Exam
+```
+const jsonData = pm.response.json();
+pm.test("Test data type of the response", () => {
+  pm.expect(jsonData).to.be.an("object");
+  pm.expect(jsonData.id_token).to.be.a("string");
+  pm.expect(jsonData.expires_in).to.be.a("string");
+  pm.expect(jsonData.error).to.be.undefined;  
+});
+```
+
 
 ###　Asserting a value type
 
