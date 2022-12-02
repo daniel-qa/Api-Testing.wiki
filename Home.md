@@ -2,8 +2,23 @@
 
 ## Neman
 
-### 產出有 Status 的報表
+### 報表
 
+報表是測試很重要的東西，newman本身也有2個預設的匯出格式
+```
+json
+junit (XML)
+```
+使用匯出報表的指令為 -r ，以下為範例
+```
+newman run "collection path" -r json
+```
+如果要一次匯出 2 種格式的報表則用 "," 做分隔，以下為範例
+```
+newman run "collection path" -r json,junit
+```
+
+* EX
 ```
 newman run Core_API2_account_cn.postman_collection.json  -r html,cli 
 
