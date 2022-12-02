@@ -31,6 +31,16 @@ C:\Users\qa\AppData\Roaming\npm\newman run Core_API2_account_cn.postman_collecti
 ## 斷言 
 [Test Sample](https://learning.postman.com/docs/writing-scripts/script-references/test-examples/)
 
+* [Testing status codes](https://learning.postman.com/docs/writing-scripts/script-references/test-examples/#testing-status-codes)
+```
+Testing status codes
+Test for the response status code:
+
+pm.test("Status code is 201", () => {
+  pm.response.to.have.status(201);
+});
+```
+
 *  Exam
 ```
 const jsonData = pm.response.json();
