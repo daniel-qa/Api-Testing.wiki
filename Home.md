@@ -6,6 +6,9 @@
 
 ```
 newman run Core_API2_account_cn.postman_collection.json  -r html,cli 
+
+C:\Users\qa\AppData\Roaming\npm\newman run Core_API2_account_cn.postman_collection.json  -r html,cli 
+
 ```
 
 
