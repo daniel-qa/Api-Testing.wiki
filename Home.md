@@ -2,6 +2,9 @@
 
 ## Neman
 
+* SSL Verification Certification
+![](https://github.com/daniel-qa/Api-Testing/blob/main/PIC/Postman_SSL%20Verification%20Certification.png?raw=true)
+
 ### 報表
 
 報表是測試很重要的東西，newman本身也有2個預設的匯出格式
