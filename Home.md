@@ -4,6 +4,12 @@
 
 ### 產出有 Status 的報表
 
+```
+newman run Core_API2_account_cn.postman_collection.json  -r html,cli 
+```
+
+
+
 ## 斷言
 
 *  Exam
