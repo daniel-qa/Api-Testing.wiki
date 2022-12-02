@@ -28,7 +28,8 @@ C:\Users\qa\AppData\Roaming\npm\newman run Core_API2_account_cn.postman_collecti
 
 
 
-## 斷言
+## 斷言 
+[Test Sample](https://learning.postman.com/docs/writing-scripts/script-references/test-examples/)
 
 *  Exam
 ```
